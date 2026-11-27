@@ -12,20 +12,21 @@ function Navbar() {
 
   const selectLanguage = (lang: string) => {
     languageContext.setLanguage(lang)
-    console.log(currentLanguage)
   }
 
   return (
-    <nav className='navbar'>
-      <Link to={"/"}><img src={logo} className='navbar__image' /></Link>
-        <p className='navbar__text'>{currentLanguage.navbar}</p>
-        <div className='navbar__language'>
-            <select className='language__select' onChange={(e) => {selectLanguage(e.target.value)}}>
-                <option value="fr">Français 🇫🇷</option>
-                <option value="en">English 🇬🇧</option>
-            </select>
-        </div>
-    </nav>
+    <>
+      <nav className='navbar'>
+        <Link to={"/"}><img src={logo} className='navbar__image' /></Link>
+          <p className='navbar__text'>{currentLanguage.navbar}</p>
+          <div className='navbar__language'>
+              <select className='language__select' onChange={(e) => {selectLanguage(e.target.value)}}>
+                  <option value="fr">Français 🇫🇷</option>
+                  <option value="en">English 🇬🇧</option>
+              </select>
+          </div>
+      </nav>
+    </>
   )
 }
 
