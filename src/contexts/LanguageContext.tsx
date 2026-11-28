@@ -2,5 +2,5 @@ import { createContext } from "react";
 
 export const LanguageContext = createContext({
   language: "fr",
-  setLanguage: (language: string) => {}
+  setLanguage: (_language: string) => {}
 })

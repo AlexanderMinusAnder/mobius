@@ -1,7 +1,7 @@
 import './Navbar.css'
 import logo from '../assets/images/logo.png'
 import { Link } from 'react-router-dom'
-import { useContext, useState } from 'react'
+import { useContext } from 'react'
 import { LanguageContext } from '../contexts/LanguageContext'
 import useCurrentLanguage from '../hooks/useCurrentLanguage'
 
