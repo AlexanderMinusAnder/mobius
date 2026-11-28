@@ -33,6 +33,7 @@ select {
   flex-direction: column;
   justify-content: left;
   font-family: 'Basteleur';
+  text-align: center;
 }
 
 a {
