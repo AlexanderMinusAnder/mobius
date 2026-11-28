@@ -37,7 +37,7 @@ const languages: Languages = {
                 "article1": "Dans l'univers du metal, Möbius apporte une touche d'optimisme et une énergie nouvelle au genre.",
                 "article2": "Fondé en 2025, le groupe prône l'importance de la persévérance, de l'unité et de la confiance en soi à travers sa discographie variée et puissante.",
                 "article3": "Un mélange de riffs puissants, de lignes de basse entraînantes, de blast beats endiablés et de mélodies intenses.",
-                "article4": "Mobius est la réponse à la sombre dystopie dans laquelle nous vivons."
+                "article4": "Möbius est la réponse à la sombre dystopie dans laquelle nous vivons."
             },
             "realization_title": "Nos réalisations",
             "realization_text": "Retrouvez nos autres réalisations sur notre ",
