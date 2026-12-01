@@ -1,9 +1,9 @@
 import './Members.css'
 import mobius from "../assets/images/mobius.jpeg"
-import kenny from "../assets/images/kenny.jpeg"
-import drayven from "../assets/images/drayven.jpeg"
-import rox from "../assets/images/rox.jpeg"
-import nathan from "../assets/images/nathan.jpeg"
+import kenny from "../assets/images/kenny.jpg"
+import drayven from "../assets/images/drayven.jpg"
+import rox from "../assets/images/rox.jpg"
+import nathan from "../assets/images/nathan.jpg"
 import { useEffect } from 'react'
 import useCurrentLanguage from '../hooks/useCurrentLanguage'
 
