@@ -8,7 +8,7 @@ import againstthewindcover from '../assets/images/againstthewind.png'
 import finaldestination from '../assets/musics/finaldestination.mp3'
 import finaldestinationcover from '../assets/images/finaldestination.png'
 import { Link } from 'react-router-dom'
-import { useEffect } from 'react'
+import { useEffect, useRef } from 'react'
 import useCurrentLanguage from '../hooks/useCurrentLanguage'
 
 function Home() {
@@ -18,6 +18,19 @@ function Home() {
   })
 
   const home = useCurrentLanguage().home
+
+  const audios = useRef<HTMLAudioElement[] | null[]>([]);
+
+  const playAudio = (index: number) => {
+    const audioList = audios.current;
+
+    audioList.forEach((audio, i) => {
+      if(audio && i !== index) {
+        audio.pause()
+        audio.currentTime = 0
+      }
+    })
+  }
 
   return (
     <>
@@ -55,21 +68,21 @@ function Home() {
 
               <div className='music__single'>
                 <img src={theoutcastcover} className='cover' />
-                <audio controls controlsList="nodownload">
+                <audio ref={(e) => {audios.current[0] = e}} controls controlsList="nodownload" onPlay={() => playAudio(0)}>
                   <source src={theoutcast} type="audio/mpeg" />
                 </audio>
               </div>
 
               <div className='music__single'>
                 <img src={againstthewindcover} className='cover' />
-                <audio controls controlsList="nodownload">
+                <audio ref={(e) => {audios.current[1] = e}} controls controlsList="nodownload" onPlay={() => playAudio(1)}>
                   <source src={againstthewind} type="audio/mpeg" />
                 </audio>
               </div>
 
               <div className='music__single'>
                 <img src={finaldestinationcover} className='cover' />
-                <audio controls controlsList="nodownload">
+                <audio ref={(e) => {audios.current[2] = e}} controls controlsList="nodownload" onPlay={() => playAudio(2)}>
                   <source src={finaldestination} type="audio/mpeg" />
                 </audio>
               </div>

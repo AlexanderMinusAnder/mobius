@@ -7,8 +7,6 @@ function useCurrentLanguage() {
 
     let language  = useContext(LanguageContext).language;
 
-    console.log(languages[language])
-
     return languages[language]
 }
 
