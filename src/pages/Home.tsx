@@ -36,7 +36,7 @@ function Home() {
     <>
         <div className='info'>
 
-          <h1 className='title'>{home.title}</h1>
+          <h1 className='titl'>{home.title}</h1>
 
           <div className='info__article'>
             <div className='info__article--category'>
