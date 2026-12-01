@@ -40,6 +40,7 @@
     .navbar__image {
         width: auto;
         height: 100px;
+        margin-top: 1rem;
     }
 
     .navbar__text {
@@ -52,6 +53,7 @@
     }
 
     .navbar__language {
-        width: 80%;
+        width: 95%;
+        padding: 0.5rem;
     }
 }

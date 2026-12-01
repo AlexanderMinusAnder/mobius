@@ -61,7 +61,7 @@ audio::-webkit-media-controls-panel {
 .music__container {
     display: flex;
     flex-direction: row;
-    gap: 5rem;
+    gap: 3rem;
     padding: 1rem;
 }
 
