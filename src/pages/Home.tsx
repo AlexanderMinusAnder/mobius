@@ -7,6 +7,7 @@ import againstthewind from '../assets/musics/againstthewind.mp3'
 import againstthewindcover from '../assets/images/againstthewind.png'
 import finaldestination from '../assets/musics/finaldestination.mp3'
 import finaldestinationcover from '../assets/images/finaldestination.png'
+import mobius from "../assets/images/mobius.jpg"
 import { Link } from 'react-router-dom'
 import { useEffect, useRef } from 'react'
 import useCurrentLanguage from '../hooks/useCurrentLanguage'
@@ -18,6 +19,7 @@ function Home() {
   })
 
   const home = useCurrentLanguage().home
+  const navbar = useCurrentLanguage().navbar
 
   const audios = useRef<HTMLAudioElement[] | null[]>([]);
 
@@ -37,6 +39,11 @@ function Home() {
         <div className='info'>
 
           <h1 className='title'>{home.title}</h1>
+
+          <div className='info__intro'>
+            <img src={mobius} className='info__intro--image' />
+            <p>{navbar}</p>
+          </div>
 
           <div className='info__article'>
             <div className='info__article--category'>
@@ -58,7 +65,7 @@ function Home() {
             </div>
           </div>
 
-          <Link to={"/members"}><img src={home.image} className='info__group--image' /></Link>
+          {/* <Link to={"/members"}><img src={home.image} className='info__group--image' /></Link> */}
         </div>
 
         <div className='music'>

@@ -15,12 +15,33 @@
     max-height: 100%;
 }
 
-.navbar__language {
-    width: 97%;
+.navbar__listing {
+    color: white;
+    list-style: none;
     display: flex;
     flex-direction: row;
-    justify-content: right;
-    padding: 1rem;
+    gap: 10rem;
+    text-align: center;
+    align-items: center;
+}
+
+.navbar__listing li {
+    text-align: center;
+    max-width: 100%;
+}
+
+.navbar__link {
+    color: white;
+}
+
+.navbar__listing li:hover {
+    cursor: pointer;
+    color: #9792f3;
+}
+
+.navbar__language {
+    padding: 0;
+    margin: 0;
 }
 
 .language__select {
