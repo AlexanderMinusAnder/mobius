@@ -42,8 +42,6 @@ function Members() {
     <div className='members'>
       <h1 className='title'>{member.title}</h1>
 
-      <img src={mobius} className='members__image'/>
-
       <div className='member__list'>
         {
           members.map((member: any) => {

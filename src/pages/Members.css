@@ -11,10 +11,6 @@
     align-items: center;
 }
 
-.members__image {
-    width: 102%;
-}
-
 .member {
     display: flex;
     flex-direction: row;
@@ -52,13 +48,10 @@
     color: black;
 }
 
-.member__image {
-    border: 10px solid rgb(174, 156, 186);
-}
-
 .member__image img {
     width: 200px;
     height: 300px;
+    border: 10px solid rgb(174, 156, 186);
 }
 
 .member__list {

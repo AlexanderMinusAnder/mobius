@@ -6,6 +6,8 @@ import Members from "./pages/Members"
 import Footer from "./components/Footer"
 import { useState } from "react"
 import Email from "./pages/Email"
+import Representations from "./pages/Representations"
+import Realisations from "./pages/Realisations"
 
 function App() {
 
@@ -19,6 +21,8 @@ function App() {
                     <Route path="/" element={<Home />} />
                     <Route path="/members" element={<Members />} />
                     <Route path="/contact" element={<Email />} />
+                    <Route path="/representations" element={<Representations />} />
+                    <Route path="/realisations" element={<Realisations />} />
                 </Routes>
                 <Footer />
             </BrowserRouter>
