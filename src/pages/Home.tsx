@@ -7,6 +7,9 @@ import againstthewind from '../assets/musics/againstthewind.mp3'
 import againstthewindcover from '../assets/images/againstthewind.png'
 import finaldestination from '../assets/musics/finaldestination.mp3'
 import finaldestinationcover from '../assets/images/finaldestination.png'
+import article1 from '../assets/images/article1.jpg'
+import article2 from '../assets/images/article2.jpeg'
+import distopia from '../assets/images/distopia.jpg'
 import mobius from "../assets/images/mobius.jpg"
 import { Link } from 'react-router-dom'
 import { useEffect, useRef } from 'react'
@@ -45,7 +48,7 @@ function Home() {
             <p>{navbar}</p>
           </div>
 
-          <div className='info__article'>
+          {/* <div className='info__article'>
             <div className='info__article--category'>
               <img src={guitare1} />
             </div>
@@ -63,7 +66,28 @@ function Home() {
             <div className='info__article--category'>
               <img src={guitare2} />
             </div>
+          </div> */}
+
+          <div className='info__part'>
+            <div className='info__part--pic'>
+              <img className='info__pic' src={article1} />
+            </div>
+            <div className='info__part--text'>
+              <p>{home.article.article2}</p>
+            </div>
           </div>
+
+          <div className='info__part'>
+            <div className='info__part--text'>
+              <p>{home.article.article3}</p>
+            </div>
+            <div className='info__part--pic'>
+              <img className='info__pic' src={article2} />
+            </div>
+          </div>
+
+          <img src={distopia} />
+          <p>{home.article.article4}</p>
 
           {/* <Link to={"/members"}><img src={home.image} className='info__group--image' /></Link> */}
         </div>
